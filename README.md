@@ -1,21 +1,52 @@
-# Clinic Management System
+# 🏥 نظام إدارة العيادات | Clinic Management System
 
-A full-stack web application designed to help doctors manage patient records, medical visits, diagnoses, and prescriptions through a simple and user-friendly interface.
+نظام ويب متكامل لإدارة العيادات الطبية، يساعد الأطباء على إدارة بيانات المرضى والزيارات الطبية والتشخيصات والروشتات من خلال واجهة استخدام سهلة ومنظمة.
 
-## Features
+تم تطوير المشروع باستخدام **ASP.NET Core Web API** للـ Backend و **React + TypeScript** للـ Frontend، مع استخدام **SQL Server** لإدارة قاعدة البيانات.
 
-- Secure doctor authentication using JWT.
-- Doctor-specific access to medical records.
-- Dashboard with statistics.
-- Create and manage patient medical visits.
-- Add multiple prescription items to each visit.
-- View medical visit history.
-- Search visits by patient name, diagnosis, or complaint.
-- View detailed medical records.
-- Print medical visit details and prescriptions.
-- Responsive user interface.
+---
 
-## Technologies Used
+## 📸 صور من المشروع | Screenshots
+
+### 1. تسجيل الدخول | Login Page
+
+![Login Page](Screenshots/login.png)
+
+### 2. لوحة التحكم | Dashboard
+
+![Dashboard](Screenshots/dashboard.png)
+
+### 3. تسجيل زيارة طبية | New Visit
+
+![New Visit](Screenshots/new-visit.png)
+
+### 4. سجل الزيارات الطبية | Visit History
+
+![Visit History](Screenshots/visit-history.png)
+
+### 5. تفاصيل الزيارة والروشتة | Visit Details
+
+![Visit Details](Screenshots/visit-details.png)
+
+---
+
+## ✨ المميزات الرئيسية | Features
+
+- تسجيل دخول آمن للأطباء باستخدام JWT Authentication.
+- لوحة تحكم تعرض إحصائيات الزيارات والمرضى والروشتات.
+- تسجيل بيانات المرضى والزيارات الطبية.
+- إضافة أكثر من دواء داخل الروشتة الطبية الواحدة.
+- عرض سجل الزيارات الطبية.
+- البحث باستخدام اسم المريض أو التشخيص أو الشكوى.
+- عرض التفاصيل الكاملة لكل زيارة طبية.
+- طباعة تفاصيل الزيارة والروشتة الطبية.
+- حماية الصفحات من الوصول غير المصرح به.
+- ضمان وصول كل طبيب إلى سجلات زياراته فقط.
+- واجهة استخدام متجاوبة مع أجهزة الكمبيوتر والهواتف.
+
+---
+
+## 🛠️ التقنيات المستخدمة | Technologies
 
 ### Backend
 - C#
@@ -33,69 +64,103 @@ A full-stack web application designed to help doctors manage patient records, me
 - Lucide React
 - CSS
 
-## Project Structure
+### Database
+- Microsoft SQL Server
+- Database First Approach
+- Primary Keys & Foreign Keys
+- Database Relationships
+- Indexes & Constraints
+
+---
+
+## 📂 هيكل المشروع | Project Structure
 
 ```text
 ClinicManagement/
 │
 ├── Backend/
-│   ├── Controllers/
-│   ├── DTOs/
-│   ├── Data/
-│   ├── Models/
-│   ├── Services/
-│   └── Program.cs
+│   ├── ClinicManagement.API/
+│   │   ├── Controllers/
+│   │   ├── DTOs/
+│   │   ├── Data/
+│   │   └── Program.cs
+│   │
+│   ├── ClinicManagement.Infrastructure/
+│   │   ├── Context/
+│   │   └── Entities/
+│   │
+│   └── ClinicManagement.slnx
 │
 ├── Frontend/
-│   ├── src/
-│   │   ├── components/
-│   │   ├── pages/
-│   │   ├── services/
-│   │   └── App.tsx
-│   └── package.json
+│   └── ClinicManagement/
+│       ├── public/
+│       ├── src/
+│       │   ├── components/
+│       │   ├── pages/
+│       │   ├── services/
+│       │   └── App.tsx
+│       └── package.json
 │
 ├── Database/
 │   └── ClinicManagementDB.sql
 │
+├── Screenshots/
+│   ├── login.png
+│   ├── dashboard.png
+│   ├── new-visit.png
+│   ├── visit-history.png
+│   └── visit-details.png
+│
 └── README.md
 ```
 
-*Note: The folder names above describe the logical project structure. Adjust them if your actual repository uses different names.*
+---
 
-## Database Setup
+## ⚙️ متطلبات التشغيل | Prerequisites
 
-The project uses Microsoft SQL Server.
+قبل تشغيل المشروع، تأكد من تثبيت:
 
-1. Open SQL Server Management Studio (SSMS).
-2. Open the script:
+- .NET SDK المتوافق مع إصدار المشروع.
+- Microsoft SQL Server.
+- SQL Server Management Studio (SSMS).
+- Node.js.
+- npm.
+- Visual Studio أو Visual Studio Code.
+
+---
+
+## 🗄️ إعداد قاعدة البيانات | Database Setup
+
+1. افتح SQL Server Management Studio.
+2. افتح الملف:
 
    `Database/ClinicManagementDB.sql`
 
-3. Execute the script to create the database and its tables.
-4. Make sure the database is created successfully.
+3. نفّذ SQL Script لإنشاء قاعدة البيانات.
+4. تأكد من إنشاء الجداول التالية:
 
-The script creates the following tables:
+| اسم الجدول | الوصف |
+|---|---|
+| Doctors | بيانات الأطباء |
+| Patients | بيانات المرضى |
+| MedicalVisits | الزيارات الطبية |
+| PrescriptionItems | الأدوية والروشتات |
 
-- Doctors
-- Patients
-- MedicalVisits
-- PrescriptionItems
+يتضمن السكربت العلاقات بين الجداول والمفاتيح الأساسية والخارجية والفهارس والقيود.
 
-It also creates the required foreign keys, constraints, and indexes.
+---
 
-## Backend Setup
+## 🔧 تشغيل Backend | Backend Setup
 
-### Requirements
+### 1. إعداد الاتصال بقاعدة البيانات
 
-- .NET SDK compatible with the backend project.
-- SQL Server.
-- Visual Studio or Visual Studio Code.
+افتح الملف:
 
-### Configuration
+`Backend/ClinicManagement.API/appsettings.json`
 
-Update the connection string in `appsettings.json` to match your SQL Server instance.
+أضف Connection String الخاص بجهازك باستخدام User Secrets أو Environment Variables.
 
-Example:
+مثال لاتصال محلي باستخدام Windows Authentication:
 
 ```json
 {
@@ -105,11 +170,24 @@ Example:
 }
 ```
 
-Configure the JWT settings using User Secrets or environment variables. Do not commit production secrets to GitHub.
+### 2. إعداد JWT
 
-### Run the Backend
+يجب توفير إعدادات JWT التالية محليًا:
 
-Open a terminal in the backend project directory and execute:
+- Key
+- Issuer
+- Audience
+- DurationInMinutes
+
+استخدم مفتاحًا سريًا قويًا، ولا ترفعه إلى GitHub.
+
+### 3. تشغيل Backend
+
+افتح Terminal داخل مجلد:
+
+`Backend/ClinicManagement.API`
+
+نفّذ:
 
 ```bash
 dotnet restore
@@ -117,91 +195,104 @@ dotnet build
 dotnet run
 ```
 
-The API is configured to run at:
+يعمل Backend على:
 
 ```text
 https://localhost:7062
 ```
 
-Swagger documentation is available at:
+### 4. Swagger
+
+يمكن الوصول إلى Swagger من خلال:
 
 ```text
 https://localhost:7062/swagger
 ```
 
-## Frontend Setup
+---
 
-### Requirements
+## 💻 تشغيل Frontend | Frontend Setup
 
-- Node.js
-- npm
+افتح Terminal داخل مجلد:
 
-### Install Dependencies
+`Frontend/ClinicManagement`
 
-Open a terminal in the frontend project directory:
+### 1. تثبيت Dependencies
 
 ```bash
 npm install
 ```
 
-### Run the Frontend
+### 2. تشغيل المشروع
 
 ```bash
 npm run dev
 ```
 
-The frontend is available at:
+يعمل Frontend على:
 
 ```text
 http://localhost:5173
 ```
 
-## Authentication
+---
 
-The application uses JWT-based authentication.
+## 🔐 المصادقة والصلاحيات | Authentication & Authorization
 
-- Doctors must log in before accessing protected pages.
-- API endpoints require a valid JWT token.
-- Doctors can access only their own medical visits.
+يعتمد النظام على JWT Authentication لتأمين الوصول إلى واجهات API.
 
-A development doctor account is created automatically by the database seeder when the database contains no doctors, according to the configured seeding logic.
+- يجب تسجيل الدخول قبل الوصول إلى الصفحات المحمية.
+- يتم تخزين كلمات المرور باستخدام Password Hashing.
+- تتطلب واجهات الزيارات الطبية وجود JWT Token صالح.
+- يتم ربط كل زيارة بالطبيب الذي قام بتسجيلها.
+- لا يمكن للطبيب الوصول إلى الزيارات الخاصة بأطباء آخرين.
 
-For development environments, the default test credentials are:
+---
+
+## 🔗 واجهات API الرئيسية | API Endpoints
+
+| HTTP Method | API Endpoint | الوصف |
+|---|---|---|
+| POST | `/api/Auth/login` | تسجيل دخول الطبيب |
+| GET | `/api/Visits` | عرض الزيارات الطبية للطبيب |
+| GET | `/api/Visits/{id}` | عرض تفاصيل زيارة محددة |
+| POST | `/api/Visits` | إنشاء زيارة طبية جديدة |
+
+جميع واجهات الزيارات تتطلب تسجيل الدخول باستخدام JWT.
+
+---
+
+## 🧪 بيانات تسجيل الدخول التجريبية | Test Credentials
+
+في بيئة التطوير، يقوم Doctor Seeder بإنشاء حساب تجريبي تلقائيًا إذا لم يوجد أي طبيب في قاعدة البيانات، وفقًا لإعدادات المشروع.
 
 ```text
 Username: doctor
 Password: Doctor@123
 ```
 
-**Important:** These credentials are for local testing only. Change or disable them before production deployment.
+**تنبيه:** بيانات الدخول مخصصة للاختبار المحلي فقط، ويجب تغييرها أو تعطيلها قبل استخدام النظام في بيئة الإنتاج.
 
-## API Endpoints
+---
 
-| Method | Endpoint | Description |
-|---|---|---|
-| POST | `/api/Auth/login` | Authenticate a doctor |
-| GET | `/api/Visits` | Get doctor's medical visits |
-| GET | `/api/Visits/{id}` | Get visit details |
-| POST | `/api/Visits` | Create a new medical visit |
+## 🔒 الأمان | Security
 
-All visit endpoints require JWT authentication and the Doctor role.
+- حماية واجهات API باستخدام JWT.
+- تخزين كلمات المرور باستخدام Hashing.
+- التحقق من صلاحيات المستخدم.
+- عزل سجلات الزيارات حسب الطبيب.
+- عدم رفع المفاتيح السرية أو بيانات الاتصال الحقيقية إلى GitHub.
 
-## Security
+---
 
-- JWT authentication protects private API endpoints.
-- Passwords are stored as hashes, not plain text.
-- Doctors can access only their own medical records.
-- Sensitive configuration values should be stored outside source control.
-
-## Notes
-
-- The database script is provided in the `Database` directory.
-- The backend and frontend must both be running to use the application.
-- Update the API base URL in the frontend if the backend runs on a different address.
-- Use test data only when evaluating the application.
-
-## Author
+## 👨‍💻 المطور | Developer
 
 **Hatem Mostafa Mohamed Abdel Hakim**
 
 Full-Stack .NET Developer
+
+**Technologies:**
+
+C# | ASP.NET Core | SQL Server | Entity Framework Core | React | TypeScript
+
+---
