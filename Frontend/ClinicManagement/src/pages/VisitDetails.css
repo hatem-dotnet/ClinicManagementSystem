@@ -1,0 +1,532 @@
+/* =================================
+   Main Layout
+================================= */
+
+.visit-details-page {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f4f6fa;
+  color: #243047;
+  font-family: Arial, sans-serif;
+}
+
+.details-header {
+  display: flex;
+  justify-content: space-between;
+  max-width: 950px;
+  margin: 0 auto 20px;
+}
+
+.back-button,
+.print-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 17px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.back-button {
+  background: white;
+  color: #334155;
+}
+
+.print-button {
+  background: #2563eb;
+  color: white;
+}
+
+/* =================================
+   Prescription Document
+================================= */
+
+.prescription-document {
+  max-width: 950px;
+  margin: auto;
+  padding: 45px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  box-sizing: border-box;
+}
+
+/* Header */
+
+.prescription-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.clinic-logo {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  background: #eaf1ff;
+  color: #2563eb;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.clinic-heading h1 {
+  margin: 0 0 7px;
+  font-size: 25px;
+  color: #1e293b;
+}
+
+.clinic-heading p {
+  margin: 0;
+  color: #8791a3;
+  font-size: 14px;
+}
+
+.prescription-label {
+  margin-left: auto;
+  text-align: right;
+}
+
+.prescription-label span {
+  display: block;
+  font-size: 10px;
+  color: #8791a3;
+  margin-bottom: 5px;
+}
+
+.prescription-label strong {
+  color: #2563eb;
+  font-size: 18px;
+}
+
+/* Dividers */
+
+.document-divider {
+  height: 1px;
+  background: #e5eaf1;
+  margin: 24px 0;
+}
+
+/* Sections */
+
+.document-section {
+  width: 100%;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 19px;
+  margin: 0 0 22px;
+  color: #1e3a5f;
+}
+
+.section-title svg {
+  color: #2563eb;
+}
+
+/* Patient Information */
+
+.patient-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px 35px;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+}
+
+.detail-item svg {
+  color: #2563eb;
+  flex-shrink: 0;
+}
+
+.detail-item span,
+.medical-info-card span {
+  display: block;
+  color: #8791a3;
+  font-size: 13px;
+  margin-bottom: 7px;
+}
+
+.detail-item strong {
+  display: block;
+  color: #243047;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+/* Medical Information */
+
+.medical-info {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  text-align: left;
+  align-items: stretch;
+}
+
+.medical-info-card {
+  background: #f8fafc;
+  border: 1px solid #e5eaf1;
+  border-radius: 9px;
+  padding: 17px;
+  min-width: 0;
+}
+
+.medical-info-card p {
+  margin: 0;
+  color: #243047;
+  font-size: 15px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.notes-card {
+  grid-column: 1 / -1;
+}
+
+/* Prescription */
+
+.prescription-list {
+  display: grid;
+  gap: 15px;
+}
+
+.medicine-card {
+  padding: 20px;
+  background: #f8fafc;
+  border: 1px solid #e5eaf1;
+  border-left: 4px solid #2563eb;
+  border-radius: 9px;
+  break-inside: avoid;
+}
+
+.medicine-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 18px;
+  color: #1e3a5f;
+  font-size: 18px;
+}
+
+.medicine-card h3 span {
+  width: 27px;
+  height: 27px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #eaf1ff;
+  color: #2563eb;
+  font-size: 14px;
+}
+
+.medicine-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px 25px;
+}
+
+.medicine-details span {
+  display: block;
+  color: #8791a3;
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+.medicine-details strong {
+  display: block;
+  color: #243047;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.empty-prescription {
+  color: #8791a3;
+  padding: 15px;
+}
+
+/* Signature */
+
+.doctor-signature {
+  width: 220px;
+  margin: 45px 0 0 auto;
+  text-align: center;
+}
+
+.doctor-signature p {
+  font-weight: 600;
+  font-size: 15px;
+  color: #334155;
+}
+
+.doctor-signature div {
+  border-bottom: 1px solid #334155;
+  margin-top: 35px;
+}
+
+/* Footer */
+
+.prescription-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 25px;
+  margin-top: 35px;
+  padding-top: 20px;
+  border-top: 2px solid #e5eaf1;
+}
+
+.footer-clinic-info h3 {
+  color: #1e3a5f;
+  font-size: 17px;
+  margin: 0 0 10px;
+}
+
+.footer-clinic-info p {
+  margin: 6px 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.footer-thank-you {
+  text-align: right;
+}
+
+.footer-thank-you p {
+  margin: 0 0 7px;
+  color: #1e3a5f;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.footer-thank-you span {
+  color: #8791a3;
+  font-size: 12px;
+}
+
+/* Loading / Error */
+
+.details-message {
+  padding: 60px;
+  text-align: center;
+}
+
+.details-message.error {
+  color: #dc2626;
+}
+
+.details-message button {
+  margin-top: 15px;
+  padding: 10px 18px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+/* =================================
+   Responsive
+================================= */
+
+@media (max-width: 600px) {
+  .visit-details-page {
+    padding: 12px;
+  }
+
+  .prescription-document {
+    padding: 22px;
+  }
+
+  .patient-details-grid,
+  .medical-info,
+  .medicine-details {
+    grid-template-columns: 1fr;
+  }
+
+  .notes-card {
+    grid-column: auto;
+  }
+
+  .prescription-header {
+    flex-wrap: wrap;
+  }
+
+  .prescription-label {
+    margin-left: 0;
+  }
+
+  .prescription-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-thank-you {
+    text-align: left;
+  }
+}
+
+/* =================================
+   A4 Print
+================================= */
+
+@media print {
+
+  @page {
+    size: A4 portrait;
+    margin: 8mm;
+  }
+
+  html,
+  body {
+    width: 100%;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: white !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .visit-details-page {
+    min-height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: white !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .prescription-document {
+    width: 100% !important;
+    max-width: none !important;
+    min-height: 281mm !important;
+    margin: 0 !important;
+    padding: 7mm !important;
+    box-sizing: border-box !important;
+    display: flex !important;
+    flex-direction: column !important;
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+  }
+
+  .prescription-header {
+    margin-bottom: 18px !important;
+  }
+
+  .clinic-logo {
+    width: 52px !important;
+    height: 52px !important;
+  }
+
+  .clinic-heading h1 {
+    font-size: 24px !important;
+  }
+
+  .clinic-heading p {
+    font-size: 13px !important;
+  }
+
+  .document-divider {
+    margin: 19px 0 !important;
+  }
+
+  .section-title {
+    font-size: 18px !important;
+    margin-bottom: 17px !important;
+  }
+
+  .patient-details-grid {
+    gap: 22px 30px !important;
+  }
+
+  .detail-item span,
+  .medical-info-card span {
+    font-size: 12px !important;
+  }
+
+  .detail-item strong {
+    font-size: 14px !important;
+  }
+
+  .medical-info {
+    gap: 13px !important;
+    text-align: left !important;
+  }
+
+  .medical-info-card {
+    padding: 14px !important;
+  }
+
+  .medical-info-card p {
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+  }
+
+  .medicine-card {
+    padding: 16px !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  .medicine-card h3 {
+    font-size: 17px !important;
+    margin-bottom: 13px !important;
+  }
+
+  .medicine-details {
+    gap: 13px 20px !important;
+  }
+
+  .medicine-details span {
+    font-size: 11px !important;
+  }
+
+  .medicine-details strong {
+    font-size: 13px !important;
+  }
+
+  .doctor-signature {
+    margin-top: 35px !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  .prescription-footer {
+    margin-top: auto !important;
+    padding-top: 17px !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: flex-end !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  .footer-clinic-info h3 {
+    font-size: 15px !important;
+  }
+
+  .footer-clinic-info p {
+    font-size: 11px !important;
+  }
+
+  .footer-thank-you p {
+    font-size: 12px !important;
+  }
+
+  .footer-thank-you span {
+    font-size: 11px !important;
+  }
+}

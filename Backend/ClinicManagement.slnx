@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ClinicManagement.API/ClinicManagement.API.csproj" />
+  <Project Path="ClinicManagement.Infrastructure/ClinicManagement.Infrastructure.csproj" />
+</Solution>
